@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { useQuery, useMutation, useQueryClient } from '@tanstack/react-query';
 import { base44 } from '@/api/base44Client';
-import { FolderOpen as DriveIcon, Search, FileText, ExternalLink, Loader2, Plus, X, Upload, Pencil, Save } from 'lucide-react';
+import { FolderOpen as DriveIcon, Search, FileText, ExternalLink, Loader2, Plus, X, Pencil, Save } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { toast } from 'sonner';

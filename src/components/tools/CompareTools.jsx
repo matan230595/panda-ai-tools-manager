@@ -1,7 +1,6 @@
 import React, { useState } from 'react';
-import { X, Star, Check, Minus, ExternalLink, DollarSign, Sparkles, Loader2, Users, Globe } from 'lucide-react';
+import { Star, Check, Minus, ExternalLink, DollarSign, Sparkles, Loader2, Users, Globe } from 'lucide-react';
 import { Button } from '@/components/ui/button';
-import { Badge } from '@/components/ui/badge';
 import { Dialog, DialogContent, DialogHeader, DialogTitle } from '@/components/ui/dialog';
 import { ScrollArea } from '@/components/ui/scroll-area';
 import { Drawer, DrawerContent, DrawerHeader, DrawerTitle, DrawerClose } from '@/components/ui/drawer';

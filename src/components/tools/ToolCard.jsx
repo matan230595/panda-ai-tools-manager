@@ -1,7 +1,7 @@
 import React, { useState, useRef, useMemo, memo } from 'react';
 import {
   Star, ExternalLink, Edit, Trash2, Tag, Flame,
-  GripVertical, Package, MoreHorizontal, Check, Copy, Share2, Link2, GraduationCap
+  GripVertical, Package, MoreHorizontal, Check, Copy, Link2, GraduationCap
 } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import {

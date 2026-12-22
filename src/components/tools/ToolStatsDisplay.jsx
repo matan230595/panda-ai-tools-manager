@@ -1,5 +1,5 @@
 import React from 'react';
-import { Calendar, TrendingUp, DollarSign, BarChart3, Star } from 'lucide-react';
+import { Calendar, DollarSign, BarChart3, Star } from 'lucide-react';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
 

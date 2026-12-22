@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { useQuery, useMutation, useQueryClient } from '@tanstack/react-query';
 import { base44 } from '@/api/base44Client';
 import { getCurrentUser } from '@/components/hooks/userScopedData';
-import { Key, Calendar, DollarSign, CreditCard, Plus, Edit, Trash2, Search, AlertCircle, BellRing } from 'lucide-react';
+import { Key, Calendar, Plus, Edit, Trash2, Search, BellRing } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Badge } from '@/components/ui/badge';

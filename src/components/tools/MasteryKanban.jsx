@@ -3,7 +3,7 @@ import { DragDropContext, Droppable, Draggable } from '@hello-pangea/dnd';
 import { useQuery, useQueryClient } from '@tanstack/react-query';
 import { base44 } from '@/api/base44Client';
 import { getCurrentUser } from '@/components/hooks/userScopedData';
-import { GraduationCap, Loader2, Sparkles, Award, Crown } from 'lucide-react';
+import { GraduationCap, Loader2, Sparkles, Crown } from 'lucide-react';
 import ToolLogo from '@/components/ToolLogo';
 
 const COLUMNS = [

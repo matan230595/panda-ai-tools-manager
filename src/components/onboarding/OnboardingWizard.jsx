@@ -1,9 +1,8 @@
 import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import {
-  Rocket, Sparkles, MessageSquare, BarChart3, BellRing, GraduationCap,
-  DollarSign, Users, Cable, CalendarDays, Settings, Target, TrendingUp,
-  ChevronLeft, ChevronRight, X, CheckCircle2, Zap, Brain, Shield, Lightbulb
+  Rocket, Sparkles, MessageSquare, GraduationCap, Cable, CalendarDays, Target, TrendingUp,
+  ChevronLeft, ChevronRight, X, CheckCircle2, Zap
 } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import confetti from 'canvas-confetti';

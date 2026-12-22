@@ -34,7 +34,7 @@ export default function useUrlFilters(defaults, serializers = {}) {
       }
     }
     return result;
-    // eslint-disable-next-line react-hooks/exhaustive-deps
+     
   }, []);
 
   const [values, setValues] = useState(readFromUrl);
@@ -64,7 +64,7 @@ export default function useUrlFilters(defaults, serializers = {}) {
     } else {
       window.history.replaceState(null, '', newUrl);
     }
-    // eslint-disable-next-line react-hooks/exhaustive-deps
+     
   }, [values]);
 
   // עדכון מצב מתי שה-URL משתנה (כפתורי חזרה/קדימה בדפדפן)
@@ -72,7 +72,7 @@ export default function useUrlFilters(defaults, serializers = {}) {
     const handlePopState = () => setValues(readFromUrl());
     window.addEventListener('popstate', handlePopState);
     return () => window.removeEventListener('popstate', handlePopState);
-    // eslint-disable-next-line react-hooks/exhaustive-deps
+     
   }, [readFromUrl]);
 
   const setValue = useCallback((key, val) => {

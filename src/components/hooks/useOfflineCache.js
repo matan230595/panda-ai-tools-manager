@@ -1,4 +1,4 @@
-import { useState, useEffect, useCallback } from 'react';
+import { useState, useEffect } from 'react';
 
 const CACHE_PREFIX = 'panda_offline_';
 const CACHE_TIMESTAMP_KEY = 'panda_offline_timestamps';

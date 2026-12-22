@@ -11,7 +11,6 @@ import ToolLearningPlanPanel from '@/components/tools/ToolLearningPlanPanel';
 import ToolRatingPanel from '@/components/tools/ToolRatingPanel';
 import ToolUsageActivity from '@/components/tools/ToolUsageActivity';
 import DriveDocsPanel from '@/components/tools/DriveDocsPanel';
-import LearningReportExport from '@/components/tools/LearningReportExport';
 import { base44 } from '@/api/base44Client';
 import { useQueryClient } from '@tanstack/react-query';
 import { toast } from 'sonner';

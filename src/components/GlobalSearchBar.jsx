@@ -3,12 +3,10 @@ import { useQuery } from '@tanstack/react-query';
 import { useNavigate } from 'react-router-dom';
 import { base44 } from '@/api/base44Client';
 import { getCurrentUser } from '@/components/hooks/userScopedData';
-import {
-  Dialog, DialogContent,
-} from '@/components/ui/dialog';
+
 import {
   Search, Sparkles, Wrench, CheckSquare, GraduationCap,
-  FileText, X, ArrowRight, Clock, TrendingUp,
+  FileText, X, ArrowRight,
 } from 'lucide-react';
 import { Input } from '@/components/ui/input';
 import { Badge } from '@/components/ui/badge';

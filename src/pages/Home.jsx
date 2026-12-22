@@ -3,7 +3,7 @@ import { useQuery, useQueryClient } from '@tanstack/react-query';
 import { base44 } from '@/api/base44Client';
 import { getCurrentUser } from '@/components/hooks/userScopedData';
 import { Link } from 'react-router-dom';
-import { CalendarDays, Search, Download, Loader2 } from 'lucide-react';
+import { CalendarDays, Download, Loader2 } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
 import AnimatedBackground from '@/components/effects/AnimatedBackground';
 import GlobalSearchBar from '@/components/GlobalSearchBar';
@@ -26,7 +26,6 @@ import { useSmartNotifications } from '@/components/hooks/useSmartNotifications'
 import { useKeyboardShortcuts } from '@/components/hooks/useKeyboardShortcuts';
 import { Toaster } from 'sonner';
 import SuspenseFallback from '@/components/ui/SuspenseFallback';
-import LoadingSpinner from '@/components/ui/LoadingSpinner';
 
 const InsightsTab = React.lazy(() => import('@/components/tabs/InsightsTab'));
 const IntegrationsTab = React.lazy(() => import('@/components/tabs/IntegrationsTab'));

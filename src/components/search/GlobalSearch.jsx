@@ -8,7 +8,7 @@ import {
   DialogHeader,
   DialogTitle,
 } from '@/components/ui/dialog';
-import { Search, Sparkles, Wrench, CheckSquare, GraduationCap, FileText, X } from 'lucide-react';
+import { Search, Sparkles, Wrench, CheckSquare, GraduationCap, X } from 'lucide-react';
 import { Input } from '@/components/ui/input';
 import { Badge } from '@/components/ui/badge';
 import NaturalLanguageSearch from '@/components/search/NaturalLanguageSearch';

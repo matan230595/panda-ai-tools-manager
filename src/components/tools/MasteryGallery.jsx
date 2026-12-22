@@ -5,7 +5,6 @@ import { getCurrentUser } from '@/components/hooks/userScopedData';
 import { GraduationCap, Loader2, Search, Sparkles, Crown, TrendingUp } from 'lucide-react';
 import ToolLogo from '@/components/ToolLogo';
 import { Input } from '@/components/ui/input';
-import { Progress } from '@/components/ui/progress';
 
 const LEVELS = [
   { id: 'מתחיל', label: 'מתחיל', icon: GraduationCap, color: 'text-sky-300', bg: 'from-sky-500/10', border: 'border-sky-400/20', bar: 'bg-sky-400' },

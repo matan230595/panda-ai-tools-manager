@@ -4,7 +4,6 @@ import { Search, Mic, X, Sparkles, TrendingUp } from 'lucide-react';
 import { Input } from '@/components/ui/input';
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
-import { base44 } from '@/api/base44Client';
 import { toast } from 'sonner';
 
 export default function SmartSearch({ onSearch, tools, quickFilters = [], searchTerm: externalSearchTerm }) {

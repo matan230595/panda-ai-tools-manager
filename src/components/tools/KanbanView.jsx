@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { Star, ExternalLink, Edit, Trash2, Key, FlaskConical, CheckCircle2, XCircle, Bookmark, Wand2 } from 'lucide-react';
+import { Star, ExternalLink, Edit, Trash2, Key, FlaskConical, CheckCircle2, Bookmark, Wand2 } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import ToolLogo from '@/components/ToolLogo';
 import { DragDropContext, Droppable, Draggable } from '@hello-pangea/dnd';

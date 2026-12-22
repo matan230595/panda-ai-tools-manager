@@ -4,14 +4,13 @@ import { base44 } from '@/api/base44Client';
 import { getCurrentUser } from '@/components/hooks/userScopedData';
 import { motion } from 'framer-motion';
 import {
-  TrendingUp, Clock, Award, Target, Calendar, Zap,
+  TrendingUp, Target, Calendar, Zap,
   ChevronRight, BarChart3, Flame, Trophy, CheckCircle2,
 } from 'lucide-react';
 import {
   BarChart, Bar, XAxis, YAxis, Tooltip, ResponsiveContainer,
   CartesianGrid, Legend,
 } from 'recharts';
-import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
 import moment from 'moment';
 

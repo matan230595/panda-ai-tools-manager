@@ -3,8 +3,7 @@ import { useParams, useNavigate } from 'react-router-dom';
 import { useQuery } from '@tanstack/react-query';
 import { base44 } from '@/api/base44Client';
 import { getCurrentUser } from '@/components/hooks/userScopedData';
-import {
-  ArrowRight, GraduationCap, TrendingUp, Clock, Target,
+import { GraduationCap, TrendingUp, Clock, Target,
   Award, Zap, BookOpen, CheckCircle2, ChevronLeft, CheckSquare,
 } from 'lucide-react';
 import {
