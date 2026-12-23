@@ -25,32 +25,14 @@ export default function SharedTools() {
     queryKey: ['shared-tools', token],
     enabled: authState === 'authenticated' && !!token,
     queryFn: async () => {
-      const links = await base44.entities.ShareLink.filter({ token, isActive: true });
-      const shareLink = links[0];
-
-      if (!shareLink) {
-        throw new Error('not_found');
-      }
-
-      const loadedTools = await Promise.all(
-        (shareLink.toolIds || []).map(async (toolId) => {
-          try {
-            return await base44.entities.AiTool.get(toolId);
-          } catch {
-            return null;
-          }
-        })
-      );
-
-      return {
-        shareLink,
-        tools: loadedTools.filter(Boolean),
-      };
+      const response = await base44.functions.invoke('getSharedTools', { token });
+      return response.data;
     },
   });
 
   const updateMutation = useMutation({
-    mutationFn: ({ id, payload }) => base44.entities.AiTool.update(id, payload),
+    mutationFn: ({ id, payload }) =>
+      base44.functions.invoke('updateSharedTool', { token, toolId: id, payload }),
     onSuccess: () => {
       queryClient.invalidateQueries({ queryKey: ['shared-tools', token] });
       toast.success('השינויים נשמרו');
